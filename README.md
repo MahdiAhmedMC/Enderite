@@ -4,7 +4,7 @@ This Addon adds a full new Enderite tier to Minecraft Bedrock Edition.
 
 Right now this beta includes:
 
-Enderite Tools (Except the Hoe and Spear),
+Enderite Tools (Except the Spear),
 
 Enderite Armor
 
