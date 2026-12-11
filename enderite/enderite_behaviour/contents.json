@@ -34,7 +34,10 @@
          "path" : "items/enderite_scrap.json"
       },
       {
-         "path" : "items/enderite_smithing_template.json"
+         "path" : "items/enderite_upgrade.json"
+      },
+      {
+         "path" : "items/netherite_ingot.json"
       },
       {
          "path" : "items/tools/enderite_axe.json"
@@ -47,6 +50,9 @@
       },
       {
          "path" : "items/tools/enderite_shovel.json"
+      },
+      {
+         "path" : "items/tools/enderite_spear.json"
       },
       {
          "path" : "items/tools/enderite_sword.json"
@@ -85,10 +91,13 @@
          "path" : "recipes/blocks/enderite_block.json"
       },
       {
-         "path" : "recipes/enderite_smithing_template_duplication.json"
+         "path" : "recipes/enderite_upgrade_duplication.json"
       },
       {
          "path" : "recipes/furnace/enderite_scrap.json"
+      },
+      {
+         "path" : "recipes/netherite_ingot.json"
       },
       {
          "path" : "recipes/scrap_enderite_ingot.json"
@@ -110,6 +119,21 @@
       },
       {
          "path" : "recipes/tools/enderite_sword.json"
+      },
+      {
+         "path" : "scripts/Armor/Armor_Toughness.js"
+      },
+      {
+         "path" : "scripts/Armor/Component.js"
+      },
+      {
+         "path" : "scripts/Armor/Knockback_Resistance.js"
+      },
+      {
+         "path" : "scripts/Armor/Lore.js"
+      },
+      {
+         "path" : "scripts/Main.js"
       }
    ],
    "version" : 1
