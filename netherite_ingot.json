@@ -1,0 +1,32 @@
+
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+    "identifier": "enderite:netherite_ingot"
+    },
+
+
+    "tags": [ "crafting_table" ],
+    "ingredients": [
+      {
+        "item": "enderite:enderite_ingot",
+        "count": 1
+      },
+      {
+        "item": "minecraft:netherite_ingot",
+        "count": 1
+      }
+    ],
+	"unlock": [
+      {
+        "item": "minecraft:netherite_ingot"
+      }
+    ],
+    "result": {
+      "item": "enderite:netherite_ingot",
+      "data": 0,
+      "count": 1
+    }
+  }
+}

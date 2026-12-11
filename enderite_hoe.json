@@ -1,0 +1,13 @@
+{
+    "format_version": "1.21.110",
+    "minecraft:recipe_smithing_transform": {
+        "description": {
+            "identifier": "enderite:smithing_enderite_hoe"
+        },
+        "tags": [ "smithing_table" ],
+        "template": "enderite:enderite_upgrade",
+        "base": "minecraft:diamond_hoe",
+        "addition": "enderite:netherite_ingot",
+        "result": "enderite:enderite_hoe"
+    }
+}
