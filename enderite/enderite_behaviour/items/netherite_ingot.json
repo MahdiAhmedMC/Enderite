@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "enderite:netherite_ingot",
+      "menu_category": {
+        "category": "items",
+        "group": "minecraft:itemGroup.name.ore"
+      }
+    },
+    "components": {
+      "minecraft:icon": "nethendrite_ingot",
+      "minecraft:tags": {
+        "tags": ["minecraft:transform_materials"]
+      }
+    }
+  }
+}
