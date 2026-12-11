@@ -20,9 +20,13 @@
 			},
             "minecraft:repairable": {
               "repair_items": [
+				{
+                  "items": ["enderite:enderite_shovel"],
+                  "repair_amount": "context.other->query.remaining_durability"
+                },
                 {
                   "items": ["enderite:enderite_ingot"],
-                  "repair_amount": "q.max_durability * 0.50"
+                  "repair_amount": "q.max_durability * 0.25"
                 }
               ]
             },
