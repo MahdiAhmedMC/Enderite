@@ -1,30 +1,13 @@
 {
-	"format_version": "1.12",
-	"minecraft:recipe_shaped": {
-		"description": {
-			"identifier": "enderite:enderite_sword"
-		},
-		"tags": [
-			"crafting_table"
-		],
-		"pattern": [
-			" T", 
-			"EN"
-		],
-		"key": {
-			"T": {
-				"item": "enderite:enderite_upgrade"
-			},
-			"N": {
-				"item": "minecraft:netherite_sword"
-			},
-			"E": {
-				"item": "enderite:enderite_ingot"
-			}
-		},
-		"result": {
-			"item": "enderite:enderite_sword",
-			"count": 1
-		}
-	}
+    "format_version": "1.21.110",
+    "minecraft:recipe_smithing_transform": {
+        "description": {
+            "identifier": "enderite:smithing_enderite_sword"
+        },
+        "tags": [ "smithing_table" ],
+        "template": "enderite:enderite_upgrade",
+        "base": "minecraft:diamond_sword",
+        "addition": "enderite:netherite_ingot",
+        "result": "enderite:enderite_sword"
+    }
 }
