@@ -18,9 +18,15 @@
             "minecraft:fire_resistant": {
               "value": true
             },
+            "enderite:better_armor": {
+              "armor_data": {
+                "toughness": 4,
+                "knockback_resistance": 2
+              }
+            },
             "minecraft:wearable": {
                 "slot": "slot.armor.legs",
-                "protection": 7
+                "protection": 6
             },
             "minecraft:durability": {
                 "damage_chance": {
@@ -31,6 +37,10 @@
             },
             "minecraft:repairable": {
                 "repair_items": [
+                    {
+                        "items": ["enderite:enderite_leggings"],
+                        "repair_amount": "context.other->query.remaining_durability"
+                    },
                     {
                         "items": ["enderite:enderite_ingot"],
                         "repair_amount": "q.max_durability * 0.25"
